@@ -14,6 +14,8 @@ func fnv1a(_ string: String) -> String {
 /// Every event created by CalMirror carries `[calmirror:<dir>:<hash>]` at the end of its notes.
 /// The marker is the only state: it tells mirrors from real events and links a mirror to its source.
 enum Marker {
+    // The pattern is a constant, so compiling it cannot fail.
+    // swiftlint:disable:next force_try
     private static let regex = try! NSRegularExpression(pattern: "\\[calmirror:(p2c|c2p):([0-9a-f]{16})\\]")
 
     static func make(_ direction: Direction, hash: String) -> String {
