@@ -1,0 +1,9 @@
+included:
+  - Sources
+  - Tests
+disabled_rules:
+  - line_length
+  - identifier_name
+  - function_body_length
+  - type_body_length
+  - file_length
