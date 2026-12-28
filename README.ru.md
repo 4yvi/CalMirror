@@ -34,6 +34,16 @@ CalMirror использует **EventKit**. Оба аккаунта уже до
 
 Mac должен быть включён. Задержка равна задержке самого Календаря. Повторяющиеся события копируются по вхождениям в окне. Участники не копируются, приглашения не рассылаются.
 
+## Автор
+
+<img src="docs/author.gif" width="96" align="left" alt="">
+
+CalMirror делает **Alexey Trofimov**.
+
+[4yvi.ru](https://4yvi.ru) · [Другие проекты](https://github.com/4yvi?tab=repositories) · [Сообщить об ошибке](https://github.com/4yvi/CalMirror/issues)
+
+<br clear="left">
+
 ## Лицензия
 
 [MIT](LICENSE)

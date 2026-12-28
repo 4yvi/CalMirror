@@ -76,6 +76,16 @@ swift test     # sync logic is covered by unit tests with an in-memory calendar
 
 `SyncCore` holds the pure sync logic (no EventKit, no UI). `CalMirror` is the EventKit adapter and the SwiftUI menu. See [docs/architecture.md](docs/architecture.md) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Author
+
+<img src="docs/author.gif" width="96" align="left" alt="">
+
+CalMirror is made by **Alexey Trofimov**.
+
+[4yvi.ru](https://4yvi.ru) · [Other projects](https://github.com/4yvi?tab=repositories) · [Report a bug](https://github.com/4yvi/CalMirror/issues)
+
+<br clear="left">
+
 ## License
 
 [MIT](LICENSE)
