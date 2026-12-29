@@ -78,7 +78,7 @@ swift test     # sync logic is covered by unit tests with an in-memory calendar
 
 ## Author
 
-<img src="docs/author.gif" width="96" align="left" alt="">
+<img src="docs/author.gif" width="113" align="left" alt="">
 
 CalMirror is made by **Alexey Trofimov**.
 

@@ -36,7 +36,7 @@ Mac должен быть включён. Задержка равна задер
 
 ## Автор
 
-<img src="docs/author.gif" width="96" align="left" alt="">
+<img src="docs/author.gif" width="113" align="left" alt="">
 
 CalMirror делает **Alexey Trofimov**.
 
